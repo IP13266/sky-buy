@@ -1,0 +1,59 @@
+@import './variables.scss';
+
+page {
+  background-color: $bg-color;
+  font-size: 28rpx;
+  color: $text-primary;
+}
+
+.container {
+  padding: 24rpx;
+}
+
+.btn-primary {
+  background-color: $primary-color;
+  color: #ffffff;
+  border-radius: 40rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  text-align: center;
+  font-size: 32rpx;
+  font-weight: 500;
+
+  &:active {
+    opacity: 0.8;
+  }
+
+  &.plain {
+    background-color: transparent;
+    color: $primary-color;
+    border: 2rpx solid $primary-color;
+  }
+
+  &.disabled {
+    background-color: #cccccc;
+    color: #ffffff;
+    pointer-events: none;
+  }
+}
+
+.btn-secondary {
+  background-color: $secondary-color;
+  color: $text-primary;
+  border-radius: 40rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  text-align: center;
+  font-size: 32rpx;
+  font-weight: 500;
+}
+
+page {
+  min-height: 100%;
+}
+
+.price {
+  color: $primary-color;
+  font-weight: bold;
+  font-family: 'DIN Alternate', -apple-system, sans-serif;
+}

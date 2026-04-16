@@ -1,0 +1,12 @@
+spring:
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: 
+      database: 0
+
+logging:
+  level:
+    com.example: debug
+    com.example.mapper: debug
